@@ -1,0 +1,6 @@
+{
+  "name": "UAE-Chennai Flight Price Intelligence Agent",
+  "description": "Continuously monitor, analyze, and predict flight prices between UAE airports (DXB, SHJ, AUH) and Chennai (MAA) with automated threshold alerts and AI-driven travel window recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
